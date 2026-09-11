@@ -101,6 +101,8 @@ https://github.com/user-attachments/assets/25740744-582e-4ac1-9a67-efee4bfec39a
 ### Ataque Concluido 
 
 
-* A busca por respostas pode custar mais do que imagina. Proteja-se.
+---
+
+⚡ *"Onde o código encontra o comportamento humano, a engenharia mais complexa de segurança ainda se resolve na psicologia de um único clique."*
 
 
